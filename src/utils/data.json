@@ -1,0 +1,267 @@
+[
+  {
+    "id": "BF4821",
+    "createdAt": "2024-1-15",
+    "paymentDue": "2024-1-22",
+    "description": "Brand Identity Package",
+    "paymentTerms": 7,
+    "clientName": "Chisom Okafor",
+    "clientEmail": "chisom.okafor@nexadigital.ng",
+    "status": "paid",
+    "senderAddress": {
+      "street": "14 Admiralty Way",
+      "city": "Lekki",
+      "postCode": "106104",
+      "country": "Nigeria"
+    },
+    "clientAddress": {
+      "street": "22 Bourdillon Road",
+      "city": "Ikoyi",
+      "postCode": "101233",
+      "country": "Nigeria"
+    },
+    "items": [
+      {
+        "name": "Logo & Visual Identity",
+        "quantity": 1,
+        "price": 2400.00,
+        "total": 2400.00
+      },
+      {
+        "name": "Brand Style Guide",
+        "quantity": 1,
+        "price": 850.00,
+        "total": 850.00
+      }
+    ],
+    "total": 3250.00
+  },
+  {
+    "id": "BF7063",
+    "createdAt": "2024-2-03",
+    "paymentDue": "2024-3-04",
+    "description": "E-Commerce Website",
+    "paymentTerms": 30,
+    "clientName": "Emeka Nwosu",
+    "clientEmail": "e.nwosu@tradehub.com",
+    "status": "pending",
+    "senderAddress": {
+      "street": "14 Admiralty Way",
+      "city": "Lekki",
+      "postCode": "106104",
+      "country": "Nigeria"
+    },
+    "clientAddress": {
+      "street": "5 Gana Street",
+      "city": "Maitama",
+      "postCode": "900271",
+      "country": "Nigeria"
+    },
+    "items": [
+      {
+        "name": "UI/UX Design",
+        "quantity": 1,
+        "price": 3200.00,
+        "total": 3200.00
+      },
+      {
+        "name": "Frontend Development",
+        "quantity": 1,
+        "price": 5500.00,
+        "total": 5500.00
+      },
+      {
+        "name": "Backend Integration",
+        "quantity": 1,
+        "price": 2800.00,
+        "total": 2800.00
+      }
+    ],
+    "total": 11500.00
+  },
+  {
+    "id": "BF1295",
+    "createdAt": "2024-2-20",
+    "paymentDue": "2024-2-27",
+    "description": "Social Media Campaign",
+    "paymentTerms": 7,
+    "clientName": "Adaeze Eze",
+    "clientEmail": "adaeze@glamourhair.ng",
+    "status": "paid",
+    "senderAddress": {
+      "street": "14 Admiralty Way",
+      "city": "Lekki",
+      "postCode": "106104",
+      "country": "Nigeria"
+    },
+    "clientAddress": {
+      "street": "31 Allen Avenue",
+      "city": "Ikeja",
+      "postCode": "100271",
+      "country": "Nigeria"
+    },
+    "items": [
+      {
+        "name": "Content Strategy",
+        "quantity": 1,
+        "price": 600.00,
+        "total": 600.00
+      },
+      {
+        "name": "Graphic Assets (12 posts)",
+        "quantity": 12,
+        "price": 45.00,
+        "total": 540.00
+      },
+      {
+        "name": "Copywriting",
+        "quantity": 1,
+        "price": 350.00,
+        "total": 350.00
+      }
+    ],
+    "total": 1490.00
+  },
+  {
+    "id": "BF3347",
+    "createdAt": "2024-3-01",
+    "paymentDue": "2024-3-02",
+    "description": "Mobile App MVP",
+    "paymentTerms": 1,
+    "clientName": "Femi Adeleke",
+    "clientEmail": "femi@rideswift.ng",
+    "status": "pending",
+    "senderAddress": {
+      "street": "14 Admiralty Way",
+      "city": "Lekki",
+      "postCode": "106104",
+      "country": "Nigeria"
+    },
+    "clientAddress": {
+      "street": "9 Opebi Road",
+      "city": "Ikeja",
+      "postCode": "100281",
+      "country": "Nigeria"
+    },
+    "items": [
+      {
+        "name": "App Design (iOS + Android)",
+        "quantity": 1,
+        "price": 4500.00,
+        "total": 4500.00
+      }
+    ],
+    "total": 4500.00
+  },
+  {
+    "id": "BF9902",
+    "createdAt": "2024-3-10",
+    "paymentDue": "2024-3-24",
+    "description": "Product Photography",
+    "paymentTerms": 14,
+    "clientName": "Ngozi Duru",
+    "clientEmail": "ngozi@craftbyfabrics.ng",
+    "status": "pending",
+    "senderAddress": {
+      "street": "14 Admiralty Way",
+      "city": "Lekki",
+      "postCode": "106104",
+      "country": "Nigeria"
+    },
+    "clientAddress": {
+      "street": "12 Awolowo Road",
+      "city": "Ikoyi",
+      "postCode": "101233",
+      "country": "Nigeria"
+    },
+    "items": [
+      {
+        "name": "Studio Photography Session",
+        "quantity": 1,
+        "price": 750.00,
+        "total": 750.00
+      },
+      {
+        "name": "Photo Editing (30 images)",
+        "quantity": 30,
+        "price": 12.00,
+        "total": 360.00
+      }
+    ],
+    "total": 1110.00
+  },
+  {
+    "id": "BF5514",
+    "createdAt": "2024-3-18",
+    "paymentDue": "2024-4-17",
+    "description": "Annual SEO Retainer",
+    "paymentTerms": 30,
+    "clientName": "Kelechi Uba",
+    "clientEmail": "k.uba@scalertech.com",
+    "status": "pending",
+    "senderAddress": {
+      "street": "14 Admiralty Way",
+      "city": "Lekki",
+      "postCode": "106104",
+      "country": "Nigeria"
+    },
+    "clientAddress": {
+      "street": "3 Aguiyi Ironsi Street",
+      "city": "Maitama",
+      "postCode": "900103",
+      "country": "Nigeria"
+    },
+    "items": [
+      {
+        "name": "Technical SEO Audit",
+        "quantity": 1,
+        "price": 1200.00,
+        "total": 1200.00
+      },
+      {
+        "name": "Monthly Content (4 articles)",
+        "quantity": 4,
+        "price": 200.00,
+        "total": 800.00
+      },
+      {
+        "name": "Link Building",
+        "quantity": 1,
+        "price": 650.00,
+        "total": 650.00
+      }
+    ],
+    "total": 2650.00
+  },
+  {
+    "id": "BF6678",
+    "createdAt": "2024-4-01",
+    "paymentDue": "2024-4-08",
+    "description": "Pitch Deck Design",
+    "paymentTerms": 7,
+    "clientName": "Tunde Bakare",
+    "clientEmail": "",
+    "status": "draft",
+    "senderAddress": {
+      "street": "14 Admiralty Way",
+      "city": "Lekki",
+      "postCode": "106104",
+      "country": "Nigeria"
+    },
+    "clientAddress": {
+      "street": "",
+      "city": "",
+      "postCode": "",
+      "country": ""
+    },
+    "items": [
+      {
+        "name": "20-Slide Pitch Deck",
+        "quantity": 1,
+        "price": 1800.00,
+        "total": 1800.00
+      }
+    ],
+    "total": 1800.00
+  }
+]

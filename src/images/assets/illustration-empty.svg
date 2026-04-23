@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 242 200" fill="none">
+  <!-- Background circle -->
+  <ellipse cx="121" cy="170" rx="90" ry="18" fill="#e8f5f0" opacity="0.8"/>
+  
+  <!-- Filing cabinet / document stack -->
+  <rect x="62" y="60" width="118" height="98" rx="8" fill="#e8f5f0" stroke="#12b886" stroke-width="2"/>
+  <rect x="72" y="72" width="98" height="14" rx="4" fill="#12b886" opacity="0.3"/>
+  <rect x="72" y="94" width="70" height="8" rx="4" fill="#12b886" opacity="0.2"/>
+  <rect x="72" y="108" width="85" height="8" rx="4" fill="#12b886" opacity="0.2"/>
+  <rect x="72" y="122" width="55" height="8" rx="4" fill="#12b886" opacity="0.15"/>
+  <rect x="72" y="136" width="40" height="8" rx="4" fill="#12b886" opacity="0.1"/>
+  
+  <!-- Document with plus -->
+  <rect x="90" y="30" width="62" height="80" rx="6" fill="white" stroke="#12b886" stroke-width="2"/>
+  <rect x="100" y="46" width="42" height="6" rx="3" fill="#12b886" opacity="0.4"/>
+  <rect x="100" y="58" width="30" height="5" rx="2.5" fill="#12b886" opacity="0.25"/>
+  <rect x="100" y="69" width="36" height="5" rx="2.5" fill="#12b886" opacity="0.25"/>
+  
+  <!-- Plus badge -->
+  <circle cx="152" cy="40" r="14" fill="#12b886"/>
+  <rect x="148" y="33" width="8" height="14" rx="2" fill="white"/>
+  <rect x="145" y="36" width="14" height="8" rx="2" fill="white"/>
+  
+  <!-- Small sparkle dots -->
+  <circle cx="52" cy="55" r="4" fill="#12b886" opacity="0.4"/>
+  <circle cx="42" cy="78" r="3" fill="#12b886" opacity="0.25"/>
+  <circle cx="195" cy="90" r="5" fill="#12b886" opacity="0.35"/>
+  <circle cx="185" cy="55" r="3" fill="#12b886" opacity="0.2"/>
+</svg>
